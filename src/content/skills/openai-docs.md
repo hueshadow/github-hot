@@ -13,10 +13,10 @@ compatible_with:
   - Codex
 skill_type: 文档写作
 install_command: Codex 内置技能；以 OpenAI 官方文档为准。
-stars: 32278
-forks: 5772
+stars: 32284
+forks: 5770
 language: Python
-last_updated: '2026-11-29'
+last_updated: '2026-11-30'
 added_at: 2026-03-17T00:00:00.000Z
 is_featured: false
 seo_aliases:
