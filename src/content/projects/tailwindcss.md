@@ -10,10 +10,10 @@ tags:
   - UI
 description: 实用优先的 CSS 框架，通过组合类名快速搭建界面。
 homepage: 'https://tailwindcss.com'
-stars: 99196
-forks: 6348
+stars: 99223
+forks: 6313
 language: TypeScript
-last_updated: '2026-12-04'
+last_updated: '2026-12-08'
 added_at: 2026-03-17T00:00:00.000Z
 is_featured: false
 seo_aliases:
