@@ -11,8 +11,8 @@ tags:
 description: 下一代前端构建工具，极速冷启动与按需编译。
 homepage: 'https://vite.dev'
 docs_url: 'https://vite.dev/guide/'
-stars: 84608
-forks: 9370
+stars: 84518
+forks: 9359
 language: TypeScript
 last_updated: '2026-12-11'
 added_at: 2026-03-18T00:00:00.000Z
