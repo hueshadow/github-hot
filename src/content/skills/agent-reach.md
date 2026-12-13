@@ -14,10 +14,10 @@ compatible_with:
   - Codex
 skill_type: 搜索研究
 install_command: 按各 Agent 的 skill 安装方式配置；此处仓库为生态参考。
-stars: 92789
-forks: 12061
+stars: 92825
+forks: 12067
 language: TypeScript
-last_updated: '2026-12-11'
+last_updated: '2026-12-13'
 added_at: 2026-03-18T00:00:00.000Z
 is_featured: false
 seo_aliases:
