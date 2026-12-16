@@ -13,10 +13,10 @@ compatible_with:
   - Cursor
 skill_type: 前端设计
 install_command: 在 Cursor Skills 目录按官方指引安装；仓库链接仅作参考文档示例。
-stars: 9747
-forks: 1120
+stars: 9751
+forks: 1119
 language: TypeScript
-last_updated: '2026-12-15'
+last_updated: '2026-12-16'
 added_at: 2026-03-19T00:00:00.000Z
 is_featured: true
 seo_aliases:
