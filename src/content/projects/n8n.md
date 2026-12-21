@@ -10,10 +10,10 @@ tags:
   - 集成
 description: 可视化工作流自动化，可自托管，连接数百种服务。
 homepage: 'https://n8n.io'
-stars: 214715
-forks: 61896
+stars: 214816
+forks: 61917
 language: TypeScript
-last_updated: '2026-12-20'
+last_updated: '2026-12-21'
 added_at: 2026-03-16T00:00:00.000Z
 is_featured: false
 ---
