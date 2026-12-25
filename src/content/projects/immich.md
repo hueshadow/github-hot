@@ -10,10 +10,10 @@ tags:
   - 照片
 description: 高性能自托管照片与视频备份，类 Google Photos 体验。
 homepage: 'https://immich.app'
-stars: 123791
-forks: 8062
+stars: 123955
+forks: 8078
 language: TypeScript
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 added_at: 2026-03-15T00:00:00.000Z
 is_featured: false
 ---
