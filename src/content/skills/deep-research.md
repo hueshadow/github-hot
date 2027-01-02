@@ -13,8 +13,8 @@ compatible_with:
   - Codex
 skill_type: 搜索研究
 install_command: 随 Codex 环境分发；以官方文档为准。
-stars: 140908
-forks: 22344
+stars: 141043
+forks: 22359
 language: Rust
 last_updated: '2026-12-28'
 added_at: 2026-03-20T00:00:00.000Z
